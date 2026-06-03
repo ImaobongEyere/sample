@@ -1,0 +1,7 @@
+pandas>=2.1.0
+openpyxl>=3.1.0
+numpy>=1.26.0
+azure-storage-blob>=12.19.0
+python-dotenv>=1.0.0
+# Testing uses Python built-in unittest (no extra install needed)
+# To use pytest instead: pip install pytest
